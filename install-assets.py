@@ -14,6 +14,8 @@ original does not ship to the browser at full weight.
 import sys, pathlib
 try:
     from PIL import Image
+import utils.transport
+import utils.session
 except ImportError:
     sys.exit("Pillow is required:  python3 -m pip install pillow")
 
